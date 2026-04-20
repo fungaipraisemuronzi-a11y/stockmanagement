@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Category</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+    <h1><%= category.name %></h1>
+
+    <form action="/categories/<%= category.id %>/delete" method="POST">
+    <input type="password" name="adminPassword" placeholder="Admin password" required>
+    <button type="submit">Delete Category</button>
+</form>
+
+<br>
+
+    <h2>Items</h2>
+
+    <ul>
+    <% items.forEach(item => { %>
+        <li>
+            <%= item.name %> - $<%= item.price %> <br><br>
+            <a href="/items/<%= item.id %>/edit">View and Update</a><br>
+
+            <form action="/items/<%= item.id %>/delete" method="POST" style="display:inline;">
+             <br>   <button type="submit">Delete</button>
+            </form>
+
+        </li>
+    <% }) %>
+</ul>
+
+    <a href="/">Back</a>
+
+</body>
+</html>

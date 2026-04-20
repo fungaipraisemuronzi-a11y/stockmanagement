@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory App</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+    <h1>Stock Categories</h1>
+
+    <a href="/categories/new">Add Category</a>
+<br>
+    <a href="/items/new">Add New Item</a>
+<br><br>
+
+    <ul>
+        <% categories.forEach(category => { %>
+            <li>
+                <a href="/categories/<%= category.id %>">
+                    <%= category.name %>
+                </a>
+            </li>
+        <% }) %>
+    </ul>
+
+</body>
+</html>

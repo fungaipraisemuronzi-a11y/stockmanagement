@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Item</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<h1>Edit Item</h1>
+
+<form action="/items/<%= item.id %>/edit" method="POST">
+
+    <label>Name:</label><br>
+    <input type="text" name="name" value="<%= item.name %>">
+    <br><br>
+
+    <label>Description:</label><br>
+    <input type="text" name="description" value="<%= item.description %>">
+    <br><br>
+
+    <label>Price:</label><br>
+    <input type="number" step="1" name="price" value="<%= item.price %>">
+    <br><br>
+
+    <label>Quantity:</label><br>
+    <input type="number" name="quantity" value="<%= item.quantity %>">
+    <br><br>
+
+    <button type="submit">Update Item</button>
+
+</form><br>
+
+<a href="/">Back</a>
+
+</body>
+</html>
